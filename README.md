@@ -1,16 +1,42 @@
-# React + Vite
+# Speed Reader
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web app for speed reading PDFs. Upload a PDF, set your reading speed (WPM), and read word-by-word with an auto-scrolling preview.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **PDF upload** – Drag and drop or click to upload
+- **Word-by-word display** – Large, centered word display
+- **Configurable WPM** – 100–1200 words per minute
+- **PDF preview** – Rendered pages with auto-scroll and current word highlight
+- **Set start position** – Click anywhere on the preview to start from that word
+- **Pause / Resume** – Click to pause or resume reading
+- **Progress bar** – Reading progress with percentage (3 decimal places)
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19 + Vite 5
+- PDF.js for PDF parsing and rendering
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:5173 and upload a PDF to start.
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Usage
+
+1. Upload a PDF (text-based; scanned/image PDFs may not work)
+2. Click the word display to start reading
+3. Adjust WPM with the slider
+4. Use "Set Start" and click a word in the preview to jump to that position
+5. Click anywhere to pause or resume
